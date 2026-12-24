@@ -1,6 +1,6 @@
 # 案例证据：《AI 为什么突然开始疯狂发布新模型？》
 
-本目录收录 `skill/news-to-hyperframes-video` 真实产出的案例文档证据，用于证明流水线可复现、可验收。
+本目录收录 `skills/news-to-hyperframes-video` 真实产出的案例文档证据，用于证明流水线可复现、可验收。
 
 | 文件 | 内容 |
 | --- | --- |

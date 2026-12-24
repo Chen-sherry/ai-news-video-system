@@ -6,7 +6,7 @@
 
 | 路径 | 内容 | 作用 |
 | --- | --- | --- |
-| `skill/news-to-hyperframes-video/` | 端到端内容生产流水线 skill | 作业要求的可复用 skill |
+| `skills/news-to-hyperframes-video/` | 端到端内容生产流水线 skill | 作业要求的可复用 skill |
 | `app/` | FastAPI + 阿里云百炼 API 最小可运行原型 | 第 5 题"开发智能体应用"的代码实现 |
 | `case/` | 案例证据：README、分镜/配音稿、字幕、来源登记、质检报告 | 证明 skill 真实产出过成品视频 |
 | `docs/` | 第 5 题完整作业解答（方案选型、架构、API 设计、验收与答辩问答） | 方案与实现说明 |
