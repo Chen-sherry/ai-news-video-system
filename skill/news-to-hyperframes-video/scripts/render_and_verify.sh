@@ -3,12 +3,13 @@
 # 用法: bash render_and_verify.sh <project_dir> <output_mp4> [桌面文件名] [quality_check.py路径]
 set -euo pipefail
 
-PROJECT="${1:-E:/1224/AI_Model_Rush/project}"
-OUTPUT="${2:-E:/1224/AI_Model_Rush/output/AI_Model_Rush_Final.mp4}"
+ROOT="${AI_VIDEO_PROJECT_ROOT:-.}"
+PROJECT="${1:-$ROOT/project}"
+OUTPUT="${2:-$ROOT/output/AI_Model_Rush_Final.mp4}"
 DESKTOP_NAME="${3:-AI_Model_Rush_Final.mp4}"
-QC_SCRIPT="${4:-E:/1224/AI_Model_Rush/scripts/quality_check.py}"
-TOOLS="${HYPERFRAMES_TOOLS:-E:/1224/tools}"
-SCRATCH="${HYPERFRAMES_SCRATCH:-E:/1224/.scratch}"
+QC_SCRIPT="${4:-$ROOT/scripts/quality_check.py}"
+TOOLS="${HYPERFRAMES_TOOLS:-$ROOT/tools}"
+SCRATCH="${HYPERFRAMES_SCRATCH:-$ROOT/.scratch}"
 
 export HYPERFRAMES_FFMPEG_PATH="$TOOLS/ffmpeg/bin/ffmpeg.exe"
 export HYPERFRAMES_FFPROBE_PATH="$TOOLS/ffmpeg/bin/ffprobe.exe"

@@ -5,10 +5,11 @@ import json
 import os
 import re
 
-FF = "E:/1224/tools/ffmpeg/bin/ffmpeg.exe"
-FP = "E:/1224/tools/ffmpeg/bin/ffprobe.exe"
-VIDEO = "E:/1224/AI_Model_Rush/output/AI_Model_Rush_Final.mp4"
-OUT = "E:/1224/AI_Model_Rush/quality_report.md"
+BASE = os.environ.get("AI_VIDEO_PROJECT_ROOT", os.getcwd())
+FF = os.environ.get("HYPERFRAMES_FFMPEG_PATH", "ffmpeg")
+FP = os.environ.get("HYPERFRAMES_FFPROBE_PATH", "ffprobe")
+VIDEO = os.path.join(BASE, "output", "AI_Model_Rush_Final.mp4")
+OUT = os.path.join(BASE, "quality_report.md")
 
 
 def run(cmd):

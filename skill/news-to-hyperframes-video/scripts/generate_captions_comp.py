@@ -5,7 +5,7 @@ import os
 import re
 import html
 
-BASE = "E:/1224/AI_Model_Rush"
+BASE = os.environ.get("AI_VIDEO_PROJECT_ROOT", os.getcwd())
 data = json.load(open(os.path.join(BASE, "subtitles", "word_boundaries.json"), encoding="utf-8"))
 groups = data["groups"]
 

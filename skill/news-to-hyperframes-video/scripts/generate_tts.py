@@ -4,7 +4,7 @@ import asyncio
 import edge_tts
 import os
 
-BASE = "E:/1224/AI_Model_Rush"
+BASE = os.environ.get("AI_VIDEO_PROJECT_ROOT", os.getcwd())
 
 SCRIPT = """最近你有没有发现，AI 圈突然变得特别热闹？GPT 和 Claude 接连推出新模型，这背后到底发生了什么？
 

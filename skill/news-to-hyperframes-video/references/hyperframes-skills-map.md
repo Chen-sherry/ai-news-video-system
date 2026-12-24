@@ -1,6 +1,6 @@
 # HyperFrames 官方 skills 调用地图
 
-已部署位置：`E:/1224/.workbuddy/skills/`（16 个官方 skill，也可复制到项目级 `.workbuddy/skills/`）。
+部署位置：项目级 `.workbuddy/skills/` 或全局 `~/.workbuddy/skills/`（16 个 HyperFrames 官方 skill）。
 
 | Skill | 在本流水线中的职责 | 何时加载 |
 |---|---|---|

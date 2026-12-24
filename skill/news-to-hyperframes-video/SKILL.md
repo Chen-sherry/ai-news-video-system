@@ -50,7 +50,7 @@ description: 端到端新闻/资讯短视频生产流水线。用户只给一个
 
 ## 阶段 2：调用 HyperFrames skills 生成分镜脚本
 
-先按 `references/hyperframes-skills-map.md` 加载官方 skills（位于 `E:/1224/.workbuddy/skills/`，可复制到项目级 `.workbuddy/skills/`）：
+先按 `references/hyperframes-skills-map.md` 加载官方 skills（位于项目级 `.workbuddy/skills/` 或全局 `~/.workbuddy/skills/`）：
 
 - `hyperframes`（渲染契约与 Work loop，必读）
 - `hyperframes-cli`（`init` / `lint` / `check` / `snapshot` / `render`）

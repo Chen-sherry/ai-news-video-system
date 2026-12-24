@@ -9,7 +9,7 @@ import edge_tts
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from generate_tts import SCRIPT, VOICE, RATE
 
-BASE = "E:/1224/AI_Model_Rush"
+BASE = os.environ.get("AI_VIDEO_PROJECT_ROOT", os.getcwd())
 
 # Semantic caption groups in exact script order (max 16 Chinese chars per line, <=2 lines)
 GROUPS = [

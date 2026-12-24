@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # 国内镜像源一键配置 HyperFrames CLI 所需的 FFmpeg / FFprobe / chrome-headless-shell
-# 用法: bash setup_env_mirror.sh [工具根目录，默认 E:/1224/tools]
+# 用法: bash setup_env_mirror.sh [工具根目录，默认 ./tools]
 set -euo pipefail
 
-TOOLS="${1:-E:/1224/tools}"
+TOOLS="${1:-${AI_VIDEO_TOOLS:-./tools}}"
 MIRROR="https://registry.npmmirror.com/-/binary"
 FF_VERSION="b6.1.1"
 CHROME_VERSION="158.0.8127.107"

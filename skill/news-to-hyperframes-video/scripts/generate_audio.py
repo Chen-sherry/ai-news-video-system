@@ -6,7 +6,7 @@ import wave
 import array
 import random
 
-BASE = "E:/1224/AI_Model_Rush"
+BASE = os.environ.get("AI_VIDEO_PROJECT_ROOT", os.getcwd())
 SR = 22050
 DUR = 61.56
 
